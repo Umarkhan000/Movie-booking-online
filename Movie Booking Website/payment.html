@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="payment.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="hero">
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="index.html#movies-section"><i class="fas fa-film"></i> Movies</a></li>
+                <li><a href="theatres.html"><i class="fas fa-video"></i> Theatres</a></li>
+                <!-- <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li> -->
+            </ul>
+        </nav>
+    </header>
+    <section class="payment-section">
+        <h2>Select Your Payment Method</h2>
+        <div id="totalAmount" class="total-amount">
+            Total Amount: ₹<span id="amountDisplay">0</span>
+        </div>
+
+        <form id="paymentForm" action="confirmation.html" method="POST">
+            <div class="payment-options">
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="gpay" required>
+                    <span class="payment-icon">
+                        <img src="gpay.png" alt="Gpay">
+                    </span>
+                    <span class="payment-label">Gpay</span>
+                    <button type="button" class="select-button">Select</button>
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="cash">
+                    <span class="payment-icon">
+                        <img src="cash.avif" alt="Cash">
+                    </span>
+                    <span class="payment-label">Cash</span>
+                    <button type="button" class="select-button">Select</button>
+                </label>
+            </div>
+            <button type="submit" class="btn pay-btn">Proceed to Payment</button>
+        </form>
+    </section>
+
+    <script src="payment.js"></script>
+</body>
+</html>
